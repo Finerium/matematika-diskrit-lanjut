@@ -8,11 +8,10 @@ import os
 from pyswip import Prolog
 
 prolog = Prolog()
-# consult memakai path relatif: kurung siku di nama folder pengumpulan dibaca SWI-Prolog sebagai
-# wildcard, jadi path absolut tidak menemukan berkas apa pun dan KB diam-diam tidak termuat
-os.chdir(os.path.dirname(os.path.abspath(__file__)))
-KB_FILE = "prolog_kb.pl"
-prolog.consult(KB_FILE)
+KB_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "prolog_kb.pl")
+# consult() membaca kurung siku di nama folder pengumpulan sebagai wildcard sehingga KB diam-diam tidak termuat,
+# jadi KB dimuat dengan load_files tanpa ekspansi nama berkas
+list(prolog.query(f"load_files('{KB_FILE}', [expand(false)])"))
 print("KB Prolog 'prolog_kb.pl' berhasil dimuat.")
 
 print("\n--- Tugas A: facts berbasis variabel ---")

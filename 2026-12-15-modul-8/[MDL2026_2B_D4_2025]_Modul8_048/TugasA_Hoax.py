@@ -8,8 +8,8 @@ import os
 from pyswip import Prolog
 
 prolog = Prolog()
-os.chdir(os.path.dirname(os.path.abspath(__file__)))  # path relatif, nama folder memuat kurung siku
-prolog.consult("kb_hoax.pl")
+KB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kb_hoax.pl")
+list(prolog.query(f"load_files('{KB}', [expand(false)])"))  # nama folder memuat kurung siku
 
 hasil = list(prolog.query("sulit_diberantas(akun1)"))
 print(f"?- sulit_diberantas(akun1).  ->  {bool(hasil)}")

@@ -60,7 +60,7 @@ Catatan modul FOL (6 sampai 9):
   (Tutorial01 Modul 7), Tutorial02 Modul 7 memakai objek `prolog` dari Tutorial01, seluruh Tutorial01 Modul 8 menjorok
   4 spasi, dan zip Modul 9 tidak berisi berkas .py sehingga kode tutorial disalin dari docx.
 - Nama folder pengumpulan memakai kurung siku. `consult/1` SWI-Prolog membaca kurung siku sebagai wildcard, jadi
-  program memuat `prolog_kb.pl` dengan path relatif setelah `os.chdir` ke foldernya.
+  program memuat `prolog_kb.pl` dengan `load_files(Berkas, [expand(false)])` dan path absolut.
 - Modul 8 Tugas B punya aplikasi Streamlit (`app_inferensi_streamlit.py`) dari contoh dosen yang diisi KB tugas besar.
 - Modul 9 Task01 membandingkan dua versi simulasi unifikasi Python dari modul dengan `unify_with_occurs_check/2`.
 

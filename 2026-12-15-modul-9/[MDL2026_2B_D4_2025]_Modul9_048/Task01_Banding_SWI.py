@@ -12,7 +12,8 @@ from pyswip import Prolog
 
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 prolog = Prolog()
-prolog.consult("banding_swi.pl")
+# nama folder memuat kurung siku, jadi dimuat dengan load_files tanpa ekspansi wildcard
+list(prolog.query(f"load_files('{os.path.abspath('banding_swi.pl')}', [expand(false)])"))
 
 # fungsi unifikasi diambil dari kedua versi tutorial, output demo bawaannya tidak dicetak ulang
 with contextlib.redirect_stdout(io.StringIO()):

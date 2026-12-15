@@ -8,10 +8,11 @@ import os
 
 from pyswip import Prolog
 
-os.chdir(os.path.dirname(os.path.abspath(__file__)))
+DIR = os.path.dirname(os.path.abspath(__file__))
 prolog = Prolog()
-prolog.consult("prolog_kb.pl")
-prolog.consult("banding_swi.pl")
+# nama folder memuat kurung siku, jadi dimuat dengan load_files tanpa ekspansi wildcard
+for kb in ("prolog_kb.pl", "banding_swi.pl"):
+    list(prolog.query(f"load_files('{os.path.join(DIR, kb)}', [expand(false)])"))
 
 print(f"?- kapasitas_turun(gasibu_atas).  ->  {bool(list(prolog.query('kapasitas_turun(gasibu_atas)')))}\n")
 
