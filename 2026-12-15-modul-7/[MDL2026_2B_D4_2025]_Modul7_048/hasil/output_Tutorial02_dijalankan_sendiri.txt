@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/ghaisan/Documents/Kuliah/matematika-diskrit-lanjut/materi/2026-12-15-modul-7/[MDL2025_2{AB}_D4_2024]_Modul7_001/Tutorial02.py", line 2, in <module>
+    prolog.assertz("laporan_kemacetan(jalan_A, waktu(pagi), severity(tinggi))")
+    ^^^^^^
+NameError: name 'prolog' is not defined

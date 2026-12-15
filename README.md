@@ -7,8 +7,8 @@ Politeknik Negeri Bandung. Semester Ganjil 2026/2027.
 - NIM   : 251524048
 - Kelas : 2B-D4
 
-Materinya teori graf. Teori memakai buku Rosen, *Discrete Mathematics and Its Applications*,
-sedangkan praktikum mengerjakan graf dengan Python, NetworkX, dan Matplotlib.
+Materinya teori graf, lalu logika orde pertama (FOL). Teori memakai buku Rosen, *Discrete Mathematics and Its
+Applications*. Praktikum graf memakai Python, NetworkX, dan Matplotlib, praktikum FOL memakai SWI-Prolog lewat pyswip.
 
 ## Jadwal
 
@@ -29,6 +29,10 @@ kelompok yang disimpan lokal.
 | [Modul 3](2026-09-15-modul-3/) | Konektivitas graf | Task01, laporan 20 halaman | Task02-04, laporan 26 halaman |
 | [Modul 4](2026-09-22-modul-4/) | Euler, Hamilton, dan Dijkstra | Task01-03, laporan 24 halaman | tidak ada |
 | [Modul 5](2026-09-22-modul-5/) | Graph coloring | Task01, laporan 13 halaman | Task02-04, laporan 17 halaman |
+| [Modul 6](2026-12-15-modul-6/) | Prolog dan pyswip, logika proposisi | Task01 + soal kelompok dikerjakan sendiri, laporan 12 halaman | dikerjakan di repo kelompok terpisah |
+| [Modul 7](2026-12-15-modul-7/) | FOL: predikat, variabel, struktur | Task01 + Tugas A-C dikerjakan sendiri, laporan 12 halaman | dikerjakan di repo kelompok terpisah |
+| [Modul 8](2026-12-15-modul-8/) | Inferensi FOL dan Streamlit | Task01 + Tugas A, B, tugas baca, laporan 27 halaman | dikerjakan di repo kelompok terpisah |
+| [Modul 9](2026-12-15-modul-9/) | Unifikasi dan resolusi | Task01 + Tugas A, B, laporan 17 halaman | dikerjakan di repo kelompok terpisah |
 
 Soal kelompok dibagi rata dan digilir, tiap anggota memegang satu soal di setiap modul. Bagian saya:
 Modul 2 Task04 (full-mesh K6), Modul 3 Task02 (jaringan jalan Simpang Lima), dan Modul 5 Task04 (rute kurir dan
@@ -47,6 +51,18 @@ Catatan pengerjaan:
   tetapi greedy dengan urutan tertentu memakai 4.
 - Modul 5 Task04 tidak memberi daftar jalan, jadi jaringan 6 area dirancang sendiri dengan tepat dua
   simpul ganjil supaya kasus Euler path bisa dibahas.
+
+Catatan modul FOL (6 sampai 9):
+
+- Modul 6 dan 7 meminta soal kelompok dikerjakan ulang sendiri, jadi laporan individu ikut memuat soal kelompok dengan
+  isu tugas besar (pasar tumpah Gasibu). Facts, rules, dan kapasitas ruas diambil dari graf tugas besar.
+- Contoh kode di modul tidak semuanya langsung jalan: string `assertz` berakhiran titik membuat syntax error di pyswip
+  (Tutorial01 Modul 7), Tutorial02 Modul 7 memakai objek `prolog` dari Tutorial01, seluruh Tutorial01 Modul 8 menjorok
+  4 spasi, dan zip Modul 9 tidak berisi berkas .py sehingga kode tutorial disalin dari docx.
+- Nama folder pengumpulan memakai kurung siku. `consult/1` SWI-Prolog membaca kurung siku sebagai wildcard, jadi
+  program memuat `prolog_kb.pl` dengan path relatif setelah `os.chdir` ke foldernya.
+- Modul 8 Tugas B punya aplikasi Streamlit (`app_inferensi_streamlit.py`) dari contoh dosen yang diisi KB tugas besar.
+- Modul 9 Task01 membandingkan dua versi simulasi unifikasi Python dari modul dengan `unify_with_occurs_check/2`.
 
 ## Tugas besar graph
 
@@ -102,6 +118,11 @@ salinan kode kelompok disimpan lokal karena memuat foto dan identitas anggota ke
   [MDL2026_2B_D4_2025]_ModulN_042_048_049.* laporan kelompok (foto kelompok, task kelompok saja)
   submission/                               zip individu dan zip kelompok
 
+2026-12-15-modul-6/ sampai 2026-12-15-modul-9/
+  [MDL2026_2B_D4_2025]_ModulN_048/          kode .py dan .pl, hasil/ berisi output program (dan screenshot Streamlit di Modul 8)
+  [MDL2026_2B_D4_2025]_ModulN_048.pdf, .docx, .txt
+  submission/                               arsip .zip untuk dikumpulkan
+
 2026-09-22-modul-4/
   [MDL2026_2B_D4_2025]_Modul4_048/          kode Task01 sampai Task03, hasil/
   [MDL2026_2B_D4_2025]_Modul4_048.pdf, .docx, .txt
@@ -120,6 +141,15 @@ Modul menyarankan Thonny, tapi berkasnya juga bisa dijalankan dari terminal atau
 Gambar graf ikut disimpan ke folder `hasil/` di samping berkas kode.
 Diuji dengan Python 3.14.6, NetworkX 3.6.1, dan Matplotlib 3.10.8.
 
+Modul 6 sampai 9 butuh SWI-Prolog (diuji 10.0.2 dari Homebrew) dan pyswip 0.3.3, Modul 8 juga Streamlit 1.68.0:
+
+```
+pip install pyswip streamlit
+cd "2026-12-15-modul-8/[MDL2026_2B_D4_2025]_Modul8_048"
+python3 "TugasB_KB Pasar Tumpah Gasibu.py"
+streamlit run app_inferensi_streamlit.py
+```
+
 ## Pengumpulan
 
 Di Teams, modul dikumpulkan per bagian, masing-masing punya slot individu dan slot kelompok:
@@ -130,6 +160,8 @@ Di Teams, modul dikumpulkan per bagian, masing-masing punya slot individu dan sl
 | Tugas 1 Kompilasi Graph Part 1 Kelompok | Senin 26 Okt 2026 23.59 | `Modul2_042_048_049.zip`, `Modul3_042_048_049.zip` (oleh perwakilan kelompok) |
 | Tugas 2 Kompilasi Graph Part 2 Individu | Kamis 29 Okt 2026 23.59 | `Modul4_048.zip`, `Modul5_048.zip` |
 | Tugas 2 Kompilasi Graph Part 2 Kelompok | Kamis 29 Okt 2026 23.59 | `Modul5_042_048_049.zip` (oleh perwakilan kelompok) |
+| Tugas 3 FOL Part 1 Individu | lihat Teams | `Modul6_048.zip`, `Modul7_048.zip` |
+| Tugas 4 FOL Part 2 Individu | lihat Teams | `Modul8_048.zip`, `Modul9_048.zip` |
 
 Semua nama arsip diawali `[MDL2026_2B_D4_2025]_` dan ada di folder `submission/` tiap modul. Instruksi slot
 Part 2 Kelompok di Teams tertulis "hanya bagian Individu", kemungkinan salin tempel dari slot individu,

@@ -1,0 +1,10 @@
+?- sulit_diberantas(akun1).  ->  True
+
+Rantai yang dilewati (dicek satu per satu):
+  menyebarkan_hoax(akun1)   True
+  anonim(akun1)             True
+  sulit_dilacak(akun1)      True
+  sulit_diberantas(akun1)   True
+
+?- sulit_diberantas(X).  ->  ['akun1']
+?- sulit_diberantas(akun2).  ->  False

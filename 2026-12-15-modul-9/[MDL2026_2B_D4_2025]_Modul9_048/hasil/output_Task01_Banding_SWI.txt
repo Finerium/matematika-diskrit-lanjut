@@ -1,0 +1,28 @@
+f(a, b) dengan f(a, c)
+  versi 1 : {}
+  versi 2 : gagal
+  SWI     : gagal
+g(X) dengan g(a)
+  versi 1 : gagal
+  versi 2 : {'X': 'a'}
+  SWI     : [X=a]
+Nama dengan ali
+  versi 1 : gagal
+  versi 2 : gagal
+  SWI     : [Nama=ali]
+X dengan f(X)
+  versi 1 : {'X': 'f(X)'}
+  versi 2 : gagal
+  SWI     : gagal
+p(f(X, Y), c) dengan p(f(a, b), c)
+  versi 1 : gagal
+  versi 2 : gagal
+  SWI     : [X=a,Y=b]
+p(X, Y) dengan p(Y, a)
+  versi 1 : gagal
+  versi 2 : {'X': 'Y', 'Y': 'a'}
+  SWI     : [X=a,Y=a]
+ayah(X, f(X)) dengan ayah(Y, budi)
+  versi 1 : gagal
+  versi 2 : gagal
+  SWI     : gagal

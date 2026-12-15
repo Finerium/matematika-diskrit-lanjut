@@ -1,0 +1,5 @@
+gasibu_atas     minggu  jam  8: 4295.7 skr/jam
+gasibu_atas     minggu  jam 13: 4826.6 skr/jam
+gasibu_atas     sabtu   jam  8: 4826.6 skr/jam
+singaperbangsa  minggu  jam  8: 0.0 skr/jam
+singaperbangsa  minggu  jam 12: 674.2 skr/jam

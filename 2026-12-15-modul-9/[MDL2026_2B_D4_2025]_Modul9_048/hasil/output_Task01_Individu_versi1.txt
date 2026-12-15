@@ -1,0 +1,27 @@
+--- Uji Kasus Sederhana ---
+Mengunifikasi: ali dengan ali
+Hasil: BERHASIL. MGU (Substitusi Paling Umum): {}
+------------------------------
+Mengunifikasi: ali dengan budi
+Hasil: Gagal Unifikasi: Konstanta berbeda atau struktur tidak sama.
+------------------------------
+Mengunifikasi: X dengan budi
+Hasil: BERHASIL. MGU (Substitusi Paling Umum): {'X': 'budi'}
+------------------------------
+Mengunifikasi: X dengan Y
+Hasil: BERHASIL. MGU (Substitusi Paling Umum): {'X': 'Y'}
+------------------------------
+
+--- Uji Kasus Kompleks (Fungsi) ---
+Mengunifikasi: f(a) dengan f(b)
+Hasil: Gagal Unifikasi: Konstanta berbeda atau struktur tidak sama.
+------------------------------
+Mengunifikasi: f(X) dengan f(b)
+Hasil: BERHASIL. MGU (Substitusi Paling Umum): {'X': 'b'}
+------------------------------
+Mengunifikasi: f(a) dengan f(Y)
+Hasil: BERHASIL. MGU (Substitusi Paling Umum): {'Y': 'a'}
+------------------------------
+Mengunifikasi: g(X) dengan f(a)
+Hasil: Gagal Unifikasi: Konstanta berbeda atau struktur tidak sama.
+------------------------------

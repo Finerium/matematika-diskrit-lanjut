@@ -1,0 +1,20 @@
+ERROR: [Thread main] Syntax error: Unbalanced operator
+ERROR: [Thread main] assertz((bandung_sate_lover(X) :- tinggal(X, bandung), suka_makan(X, sate)
+ERROR: [Thread main] ** here **
+ERROR: [Thread main] .)). 
+Traceback (most recent call last):
+  File "/Users/ghaisan/Documents/Kuliah/matematika-diskrit-lanjut/materi/2026-12-15-modul-7/[MDL2025_2{AB}_D4_2024]_Modul7_001/Tutorial01.py", line 15, in <module>
+    prolog.assertz("bandung_sate_lover(X) :- tinggal(X, bandung), suka_makan(X, sate).")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ghaisan/.venvs/matdis-fol/lib/python3.14/site-packages/pyswip/prolog.py", line 261, in assertz
+    next(
+    ~~~~^
+        cls.query(format.join(["assertz((", "))."]), *args, catcherrors=catcherrors)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ghaisan/.venvs/matdis-fol/lib/python3.14/site-packages/pyswip/prolog.py", line 171, in __call__
+    raise PrologError(
+    ...<10 lines>...
+    )
+pyswip.prolog.PrologError: Caused by: 'assertz((bandung_sate_lover(X) :- tinggal(X, bandung), suka_makan(X, sate).)).'. Returned: 'error(syntax_error(operator_balance), string(b'assertz((bandung_sate_lover(X) :- tinggal(X, bandung), suka_makan(X, sate).)). ', 74))'.

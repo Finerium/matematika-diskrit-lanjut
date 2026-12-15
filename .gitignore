@@ -22,3 +22,6 @@ draf/
 /2026-10-19-tubes-kasus-04-pasar-tumpah/kode/matdis-tubes-2026/output/output_case_*.json
 !/2026-10-19-tubes-kasus-04-pasar-tumpah/kode/matdis-tubes-2026/output/output_case_04_pasar_tumpah_gasibu*.json
 !/2026-10-19-tubes-kasus-04-pasar-tumpah/kode/matdis-tubes-2026/output/output_case_08_warga_nonton.json
+
+# pembagian tugas kelompok FOL memuat nama dan NIM anggota kelompok, disimpan lokal saja
+/2026-12-15-fol-kelompok/

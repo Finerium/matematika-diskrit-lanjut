@@ -1,0 +1,71 @@
+--- DEMO UNIFIKASI DASAR (Variabel dan Konstanta) ---
+Mengunifikasi: ali dengan ali
+----------------------------------------
+Hasil: BERHASIL. Ditemukan Substitusi Paling Umum (MGU).
+Substitusi: {}
+----------------------------------------
+
+Mengunifikasi: ali dengan budi
+----------------------------------------
+Hasil: GAGAL
+Alasan: Gagal Unifikasi: Konstanta dasar berbeda.
+----------------------------------------
+
+Mengunifikasi: X dengan budi
+----------------------------------------
+Hasil: BERHASIL. Ditemukan Substitusi Paling Umum (MGU).
+Substitusi: {'X': 'budi'}
+----------------------------------------
+
+Mengunifikasi: X dengan Y
+----------------------------------------
+Hasil: BERHASIL. Ditemukan Substitusi Paling Umum (MGU).
+Substitusi: {'X': 'Y'}
+----------------------------------------
+
+
+--- DEMO UNIFIKASI PREDIKAT/FUNGSI ---
+Mengunifikasi: suka(ali, apel) dengan suka(ali, X)
+----------------------------------------
+Hasil: BERHASIL. Ditemukan Substitusi Paling Umum (MGU).
+Substitusi: {'X': 'apel'}
+----------------------------------------
+
+Mengunifikasi: ayah(X, budi) dengan ayah(toni, Y)
+----------------------------------------
+Hasil: BERHASIL. Ditemukan Substitusi Paling Umum (MGU).
+Substitusi: {'X': 'toni', 'Y': 'budi'}
+----------------------------------------
+
+Mengunifikasi: teman(ali, X) dengan tetangga(ali, budi)
+----------------------------------------
+Hasil: GAGAL
+Alasan: Gagal Unifikasi: Nama predikat/fungsi berbeda (teman vs tetangga).
+----------------------------------------
+
+Mengunifikasi: p(a, Y, f(Z)) dengan p(a, b, f(c))
+----------------------------------------
+Hasil: BERHASIL. Ditemukan Substitusi Paling Umum (MGU).
+Substitusi: {'Y': 'b', 'Z': 'c'}
+----------------------------------------
+
+
+--- DEMO UNIFIKASI RUMIT (Chain Substitution & Occurs Check) ---
+Mengunifikasi: p(X, Y) dengan p(a, Z)
+----------------------------------------
+Hasil: BERHASIL. Ditemukan Substitusi Paling Umum (MGU).
+Substitusi: {'X': 'a', 'Y': 'Z'}
+----------------------------------------
+
+Mengunifikasi: ayah(X, f(X)) dengan ayah(Y, budi)
+----------------------------------------
+Hasil: GAGAL
+Alasan: Gagal Unifikasi: Konstanta dasar berbeda.
+----------------------------------------
+
+Mengunifikasi: p(X, f(X)) dengan p(Y, f(g(Y)))
+----------------------------------------
+Hasil: GAGAL
+Alasan: Gagal Unifikasi: Occurs Check (Variabel muncul dalam term yang disubstitusikan).
+----------------------------------------
+

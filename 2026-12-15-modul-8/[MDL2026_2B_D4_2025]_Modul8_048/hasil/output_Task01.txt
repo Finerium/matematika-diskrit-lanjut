@@ -1,0 +1,8 @@
+--- 1. Facts Dasar ---
+--- 2. Rules Inferensi (Implikasi Universal) ---
+
+--- 3. Query dan Hasil Inferensi ---
+Q1 (Socrates): True (Ditarik dari Rule A)
+Q2 (Siapa Fana): ['socrates', 'ali'] (Hasil Unifikasi: Socrates dan Ali)
+Q3 (Siapa Lulus): ['ali'] (Hanya Ali)
+Q4 (Budi Kerja Startup): True (Ditarik dari Rantai Inferensi)

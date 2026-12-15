@@ -1,0 +1,5 @@
+Query 1: Siapa saja mahasiswa?
+Hasil: ['ali', 'budi', 'cici']
+
+Query 2: Siapa mahasiswa laki-laki?
+Hasil: ['ali', 'budi']

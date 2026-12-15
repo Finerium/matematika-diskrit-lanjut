@@ -1,0 +1,8 @@
+Query 1: Siapa saja yang tinggal di Bandung?
+Hasil (Pyswip): ['ali', 'budi']
+
+Query 2: Siapa saja Bandung Sate Lover?
+Hasil (Pyswip): ['budi']
+
+Query 3: Jalan mana yang kemacetannya tinggi?
+Jalan dengan severity tinggi: ['jalan_A']

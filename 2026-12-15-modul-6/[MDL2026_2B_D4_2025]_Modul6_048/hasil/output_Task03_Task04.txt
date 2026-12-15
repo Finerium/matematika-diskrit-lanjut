@@ -1,0 +1,25 @@
+Fakta Akar Masalah: Pasar Tumpah Gasibu dan Arus Maksimum Kendaraan
+Fact  1: pengunjung_memadati_badan_jalan -> True
+Fact  2: pedagang_berjualan_di_badan_jalan -> True
+Fact  3: parkir_liar_di_badan_jalan -> True
+Fact  4: pengendara_berhenti_mendadak -> True
+Fact  5: trotoar_dipakai_lapak -> True
+Fact  6: lahan_parkir_tidak_cukup -> True
+Fact  7: akses_parkir_menyatu_jalur_utama -> True
+Fact  8: penyeberangan_tidak_diatur -> True
+Fact  9: penertiban_tidak_berkelanjutan -> True
+Fact 10: lebar_efektif_tidak_tercatat -> True
+
+Rules Implikasi Awal:
+Rule 1: lebar_efektif_berkurang :- pedagang_berjualan_di_badan_jalan, trotoar_dipakai_lapak, parkir_liar_di_badan_jalan
+Rule 2: hambatan_samping_tinggi :- pengunjung_memadati_badan_jalan, pengendara_berhenti_mendadak, akses_parkir_menyatu_jalur_utama
+Rule 3: arus_maksimum_turun :- lebar_efektif_berkurang, hambatan_samping_tinggi
+
+Hasil Inferensi (Query):
+Query 1 (Lebar efektif jalan berkurang?): True
+Query 2 (Arus maksimum kendaraan turun?): True
+Query 3 (Kalau pedagang tidak lagi di badan jalan):
+  hambatan_samping_tinggi : True
+  lebar_efektif_berkurang : False
+  arus_maksimum_turun     : False
+Fakta dikembalikan, arus_maksimum_turun: True

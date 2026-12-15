@@ -1,0 +1,38 @@
+?- kapasitas_turun(gasibu_atas).  ->  True
+
+[1  goal vs head Rule 2]
+  kapasitas_turun(gasibu_atas)
+  kapasitas_turun(X1)
+  MGU: [X1=gasibu_atas]
+[2a body Rule 2 vs head Rule 1]
+  hambatan_samping_tinggi(gasibu_atas)
+  hambatan_samping_tinggi(X2)
+  MGU: [X2=gasibu_atas]
+[2b body Rule 1 vs fakta]
+  lapak_di_badan_jalan(gasibu_atas)
+  lapak_di_badan_jalan(gasibu_atas)
+  MGU: []
+[2c body Rule 1 vs fakta]
+  pengunjung_padat(gasibu_atas)
+  pengunjung_padat(gasibu_atas)
+  MGU: []
+[2d body Rule 2 vs fakta]
+  ruas_jalan(gasibu_atas, A, K)
+  ruas_jalan(dipatiukur_tengah, arah(s2, v_hasanuddin), kapasitas(1372.6))
+  MGU: gagal
+[2d body Rule 2 vs fakta]
+  ruas_jalan(gasibu_atas, A, K)
+  ruas_jalan(dipatiukur_utara, arah(v_hasanuddin, v_singaperbangsa), kapasitas(1372.6))
+  MGU: gagal
+[2d body Rule 2 vs fakta]
+  ruas_jalan(gasibu_atas, A, K)
+  ruas_jalan(hasanuddin, arah(v_hasanuddin, v_djuanda_hasanuddin), kapasitas(1047.5))
+  MGU: gagal
+[2d body Rule 2 vs fakta]
+  ruas_jalan(gasibu_atas, A, K)
+  ruas_jalan(singaperbangsa, arah(v_singaperbangsa, v_titiran), kapasitas(674.2))
+  MGU: gagal
+[2d body Rule 2 vs fakta]
+  ruas_jalan(gasibu_atas, A, K)
+  ruas_jalan(gasibu_atas, arah(v_gasibu_barat, v_gasibu_timur), kapasitas(4826.6))
+  MGU: [A=arah(v_gasibu_barat,v_gasibu_timur),K=kapasitas(4826.6)]

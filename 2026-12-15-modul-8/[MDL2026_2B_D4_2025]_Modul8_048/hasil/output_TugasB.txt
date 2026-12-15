@@ -1,0 +1,11 @@
+KB dibangun: 8 facts, 5 rules
+Inferensi 1: Hambatan samping
+  ?- hambatan_samping_tinggi(X).  ->  X = gasibu_atas
+Inferensi 2: Kapasitas turun
+  ?- kapasitas_turun(X).  ->  X = gasibu_atas
+Inferensi 3: Penataan lapak
+  ?- perlu_penataan_lapak(gasibu_atas).  ->  True
+Inferensi 4: Jalur pengganti
+  ?- jalur_pengganti(X, Y).  ->  X = dipatiukur_utara, Y = hasanuddin
+Inferensi 5: Uji fakta negatif
+  ?- perlu_penataan_lapak(hasanuddin).  ->  False
